@@ -6,84 +6,89 @@
   <title>Data Science Projects | Shumaila Liaqat</title>
   <style>
     body { font-family: Arial, sans-serif; max-width: 1200px; margin: 0 auto; padding: 20px; background-color: #f4f7f8; }
-    
-    /* HEADER */
-    .header { text-align: center; margin-bottom: 30px; padding: 20px; background: white; border-radius: 10px; }
-    .profile-pic { width: 100px; border-radius: 50%; margin-bottom: 10px; }
-    
-    /* NAV & BACK LINK */
     .back-link { margin-bottom: 25px; }
     .back-link a { color: #27ae60; text-decoration: none; }
     .back-link a:hover { text-decoration: underline; }
     h1 { color: #27ae60; text-align: center; }
-    
-    /* PROJECT CARDS */
-    .project-card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; }
-    .project-card h3 { margin-top: 0; }
-    .project-card a { color: #27ae60; text-decoration: none; }
-    .project-card a:hover { text-decoration: underline; }
-    
-    /* FOOTER */
+    .project-card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; overflow: hidden; }
+    .project-card a { text-decoration: none; color: inherit; display: flex; gap: 20px; }
+    .project-image-side { flex: 0 0 350px; }
+    .project-image-side img { width: 100%; height: auto; border-radius: 4px; object-fit: cover; }
+    .project-text-side { flex: 1; }
+    .project-text-side h3 { margin-top: 0; color: #333; }
+    .project-details { padding-left: 20px; margin: 10px 0; }
+    .project-details li { margin-bottom: 6px; color: #555; line-height: 1.6; }
     .footer { text-align: center; margin-top: 60px; padding: 20px; color: #666; font-size: 0.9em; border-top: 1px solid #ddd; }
+    @media (max-width: 768px) {
+      .project-card a { flex-direction: column; }
+      .project-image-side { flex: none; width: 100%; }
+    }
   </style>
 </head>
 <body>
 
-  <!-- HEADER -->
-  <div class="header">
-    <img src="Shumaila_Liaqat.jpeg" alt="Shumaila Liaqat" class="profile-pic">
-    <h2>Shumaila Liaqat</h2>
-    <p>Data Analyst · Freelance & Remote · UK</p>
-  </div>
-
-  <!-- BACK LINK -->
   <div class="back-link">
     <a href="index.html">← Back to Home</a>
   </div>
 
   <h1>🤖 Data Science & Machine Learning Projects</h1>
 
-  <!-- PROJECTS -->
   <div class="project-card">
-    <h3>Robust_ML_Retail_Sales_Prediction</h3>
-    <p>Tested prediction-model robustness against missing values and outliers using Python, Scikit-learn and Matplotlib.</p>
-    <a href="https://github.com/Shumaila1987/robust_ml_retail_project" target="_blank">View on GitHub →</a>
-  </div>
-
-  <div class="project-card">
-    <h3>Retail-Sales Robustness Experiment</h3>
-    <p>Assessed Random-Forest sensitivity to extreme-price outliers and missing entries.</p>
-    <a href="https://github.com/Shumaila1987/Retail_Sales-Robustness-Experiment-Project" target="_blank">View on GitHub →</a>
-  </div>
-
-  <div class="project-card">
-    <h3>Cafe-Sales Robustness-Testing Project</h3>
-    <p>Tested Random-Forest prediction robustness against synthetic extreme-price outliers.</p>
-    <a href="https://github.com/Shumaila1987/Cafe-Sales-Robustness-Testing-Project" target="_blank">View on GitHub →</a>
+    <a href="https://github.com/Shumaila1987/robust_ml_retail_project" target="_blank" rel="noopener noreferrer">
+      <div class="project-image-side"><img src="rmse_comparison_chart.png" alt="Robust-ML Retail-Sales Prediction Experiment Chart"></div>
+      <div class="project-text-side">
+        <h3>Robust-ML-Retail-Sales Prediction</h3>
+        <ul class="project-details">
+          <li>Prepared retail-transaction dataset in Excel; used Python ML to compare Decision-Tree vs Random-Forest robustness.</li>
+          <li>Tested model performance against missing values and outliers — visualised results with RMSE comparison charts.</li>
+        </ul>
+      </div>
+    </a>
   </div>
 
   <div class="project-card">
-    <h3>Air-Quality-Forecasting-Model-Robustness-Test</h3>
-    <p>Tested Random-Forest forecast robustness for urban PM10 against synthetic positive-spike outliers.</p>
-    <a href="https://github.com/Shumaila1987/Air-Quality-Forecasting-Model-Robustness-Test" target="_blank">View on GitHub →</a>
+    <a href="https://github.com/Shumaila1987/Retail_Sales-Robustness-Experiment-Project" target="_blank" rel="noopener noreferrer">
+      <div class="project-image-side"><img src="rmse_comparison.png" alt="Retail-Sales Robustness Experiment RMSE chart"></div>
+      <div class="project-text-side">
+        <h3>Retail-Sales Robustness Experiment</h3>
+        <ul class="project-details">
+          <li>Explored real retail-transaction data issues — missing values and extreme-price outliers.</li>
+          <li>Trained Random-Forest models in Python; compared prediction error before and after outlier removal.</li>
+        </ul>
+      </div>
+    </a>
   </div>
 
   <div class="project-card">
-    <h3>Robustness-Series-Interactive-Dashboard</h3>
-    <p>Consolidated four robustness-testing experiment results into one interactive Power BI report.</p>
-    <a href="https://github.com/Shumaila1987/Robustness-Analysis-Interactive-Dashboard" target="_blank">View on GitHub →</a>
+    <a href="https://github.com/Shumaila1987/Cafe-Sales-Robustness-Testing-Project" target="_blank" rel="noopener noreferrer">
+      <div class="project-image-side"><img src="cafe_robust_rmse_chart.png" alt="Cafe-Sales Robustness-Test RMSE chart"></div>
+      <div class="project-text-side">
+        <h3>Cafe-Sales Robustness-Testing Project</h3>
+        <ul class="project-details">
+          <li>Tested Random-Forest prediction robustness against synthetic extreme-price outliers in cafe transaction data.</li>
+          <li>Measured how artificial data faults affect forecast accuracy vs clean baseline data.</li>
+        </ul>
+      </div>
+    </a>
   </div>
 
   <div class="project-card">
-    <h3>Air Quality Analysis — NO₂ Forecasting with Random Forest Regression</h3>
-    <p>Time-series analysis & forecasting of urban NO₂ concentrations; identified seasonal patterns.</p>
-    <a href="https://github.com/Shumaila1987/Air-Quality-Analysis_Random-Forest-Forecasting" target="_blank">View on GitHub →</a>
+    <a href="https://github.com/Shumaila1987/Air-Quality-Forecasting-Model-Robustness-Test" target="_blank" rel="noopener noreferrer">
+      <div class="project-image-side"><img src="robustness_rmse_plot.png" alt="Air-Quality-Forecast Robustness-Test chart"></div>
+      <div class="project-text-side">
+        <h3>Air-Quality-Forecasting-Model Robustness-Test</h3>
+        <ul class="project-details">
+          <li>Tested Random-Forest forecast robustness for urban PM10 against synthetic positive-spike outliers.</li>
+          <li>Compared model performance on clean sensor data vs data with introduced measurement faults.</li>
+        </ul>
+      </div>
+    </a>
   </div>
 
-  <!-- FOOTER -->
-  <div class="footer">
-    <p>Copyright 2026 Shumaila Liaqat · Data Analyst Portfolio</p>
-  </div>
-
-</body>
-</html>
+  <div class="project-card">
+    <a href="https://github.com/Shumaila1987/Robustness-Analysis-Interactive-Dashboard" target="_blank" rel="noopener noreferrer">
+      <div class="project-image-side"><img src="robustness-series-dashboard.png" alt="Robustness-Series-Dashboard screenshot"></div>
+      <div class="project-text-side">
+        <h3>Robustness-Series-Interactive-Dashboard</h3>
+        <ul class="project-details">
+          <li>Consolidated four Python robustness-testing experiments into
