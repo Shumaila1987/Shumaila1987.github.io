@@ -32,32 +32,48 @@
   </div>
 
   <h1>📊 Data Analysis Projects</h1>
-  <div class="project-card">
-    <a href="https://github.com/Shumaila1987/Electricity-Billing-Management-System" target="_blank" rel="noopener noreferrer">
-      <div class="project-image-side"><img src="ER_Diagram.png" alt="Entity relationship diagram for the electricity billing database"></div>
-      <div class="project-text-side">
-        <h3>Electricity Billing Management System</h3>
-        <ul class="project-details">
-          <li>Designed a relational database for electricity billing operations using MySQL.</li>
-          <li>Created ER diagrams and structured tables for customers, tariffs, usage records and bills.</li>
-        </ul>
-      </div>
-    </a>
-  </div>
 
+A<div class="project-card">
+  <a href="https://github.com/Shumaila1987/Electricity-Billing-Management-System" target="_blank" rel="noopener noreferrer">
+    <div class="project-image-side">
+      <img src="ER_Diagram.png" alt="Entity relationship diagram for the electricity billing database" loading="lazy">
+    </div>
+    <div class="project-text-side">
+      <h3>Electricity Billing Management System</h3>
+      <p>This project involved designing a complete relational database for electricity billing operations. I started by analysing the system requirements, identifying the main entities — customers, meters, tariffs, meter readings, bills, and payments — and understanding how they relate to one another.</p>
+      <ul class="project-details">
+        <li>Created a detailed Entity Relationship (ER) diagram showing all tables, their attributes, data types, primary keys, and foreign key connections</li>
+        <li>Normalised the database structure to reduce data redundancy and ensure accuracy across all records</li>
+        <li>Set up proper relationships: one customer can have multiple meters, each meter records periodic usage readings, readings are charged based on the correct tariff, and every bill links to its corresponding payment record</li>
+        <li>Designed the system to support all core operations, registering new customers, managing tariff rates, tracking meter status, recording consumption, generating invoices, and monitoring payment status</li>
+        <li>Built with data consistency in mind, making information easy to query, update, and maintain</li>
+      </ul>
+      <p><strong>Tools used:</strong> MySQL, ER diagramming tool</p>
+    </div>
+  </a>
+</div>
 
-  <div class="project-card">
-    <a href="https://github.com/Shumaila1987/Customer-Segmentation-using-RFM-Analysis." target="_blank" rel="noopener noreferrer">
-      <div class="project-image-side"><img src="Customer_Segmentation_ER_Diagram-1.png" alt="Customer Segmentation — RFM Analysis"></div>
-      <div class="project-text-side">
-        <h3>Customer Segmentation with RFM Analysis</h3>
-        <ul class="project-details">
-          <li>Used Python and Pandas to clean transaction data, calculate recency, frequency and monetary metrics.</li>
-          <li>Grouped customers into actionable segments such as Champions, Loyal Customers and At Risk.</li>
-        </ul>
-      </div>
-    </a>
-  </div>
+<div class="project-card">
+  <a href="https://github.com/Shumaila1987/Customer-Segmentation-using-RFM-Analysis" target="_blank" rel="noopener noreferrer">
+    <div class="project-image-side">
+      <img src="Customer_Segmentation_ER_Diagram-1.png" alt="Customer Segmentation RFM Analysis Dashboard" loading="lazy">
+    </div>
+    <div class="project-text-side">
+      <h3>Customer Segmentation with RFM Analysis</h3>
+      <p>RFM analysis is a powerful marketing analytics technique used to categorise customers based on their purchasing behaviour. The acronym stands for Recency — how recently a customer made a purchase; Frequency — how often they make purchases; and Monetary Value — how much they spend in total. By scoring customers on these three dimensions, businesses can identify their most valuable groups, tailor communication strategies, and improve customer retention.</p>
+      <ul class="project-details">
+        <li>Loaded and examined transactional sales data to understand customer purchasing patterns and identify key fields needed for analysis</li>
+        <li>Cleaned the dataset by handling missing values, removing duplicate records, filtering out cancelled or returned orders, and ensuring consistent date and currency formats</li>
+        <li>Calculated three core metrics for each unique customer: how many days had passed since their most recent transaction, the total count of their orders, and the sum of all their purchase amounts</li>
+        <li>Divided customers into equal groups for each metric and assigned a score from 1 to 5, where a higher score indicates more recent activity, more frequent purchases, or higher spending</li>
+        <li>Combined individual RFM scores into a composite score and grouped customers into meaningful segments such as Champions, Loyal Customers, New Customers, At Risk, and Lost Customers</li>
+        <li>Analysed each segment to understand their characteristics, identifying which groups drive the most revenue, which need re-engagement campaigns, and which offer opportunities for growth</li>
+        <li>Generated clear insights and recommendations that businesses can use to prioritise marketing efforts, allocate budgets effectively, and build stronger customer relationships</li>
+      </ul>
+      <p><strong>Tools used:</strong> Python — Pandas for data manipulation, Matplotlib for visualisation</p>
+    </div>
+  </a>
+</div>
 
   <div class="project-card">
     <a href="https://github.com/Shumaila1987/Superstore_Sales_Data_Analysis" target="_blank" rel="noopener noreferrer">
