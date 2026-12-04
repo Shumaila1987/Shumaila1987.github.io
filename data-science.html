@@ -71,30 +71,43 @@
 </div>
 
   <div class="project-card">
-    <a href="https://github.com/Shumaila1987/Cafe-Sales-Robustness-Testing-Project" target="_blank" rel="noopener noreferrer">
-      <div class="project-image-side"><img src="cafe_robust_rmse_chart.png" alt="Cafe-Sales Robustness-Test RMSE chart"></div>
-      <div class="project-text-side">
-        <h3>Cafe-Sales Robustness-Testing Project</h3>
-        <ul class="project-details">
-          <li>Tested Random-Forest prediction robustness against synthetic extreme-price outliers in cafe transaction data.</li>
-          <li>Measured how artificial data faults affect forecast accuracy vs clean baseline data.</li>
-        </ul>
-      </div>
-    </a>
-  </div>
+  <a href="https://github.com/Shumaila1987/Cafe-Sales-Robustness-Testing-Project" target="_blank" rel="noopener noreferrer">
+    <div class="project-image-side">
+      <img src="cafe_robust_rmse_chart.png" alt="RMSE Comparison — Cafe Sales Robustness Test" loading="lazy">
+    </div>
+    <div class="project-text-side">
+      <h3>Cafe Sales Robustness Testing Project</h3>
+      <p>Tested how reliably a Random Forest model predicts cafe sales when synthetic outliers are introduced into the transaction data.</p>
+      <ul class="project-details">
+        <li>Created a clean baseline dataset from original cafe sales transaction records</li>
+        <li>Introduced synthetic extreme-price outliers to simulate real-world data errors</li>
+        <li>Trained Random Forest models on both clean and corrupted datasets in Python</li>
+        <li>Measured and compared forecast accuracy (RMSE) to quantify performance drop</li>
+        <li>Demonstrated how sensitive sales predictions are to even small amounts of bad data</li>
+      </ul>
+    </div>
+  </a>
+</div>
+<div class="project-card">
+  <a href="https://github.com/Shumaila1987/Air-Quality-Forecasting-Model-Robustness-Test" target="_blank" rel="noopener noreferrer">
+    <div class="project-image-side">
+      <img src="robustness_rmse_plot.png" alt="Forecast Model Robustness Under Simulated Sensor Data Disturbances" loading="lazy">
+    </div>
+    <div class="project-text-side">
+      <h3>Air-Quality-Forecasting Model Robustness Test</h3>
+      <p>Evaluated how well a Random Forest PM10 forecasting model handles missing readings and spike outliers in air quality sensor data.</p>
+      <ul class="project-details">
+        <li>Prepared clean urban PM10 sensor readings from monitoring station data</li>
+        <li>Introduced controlled disturbances: 5% missing values and 5% spike outliers</li>
+        <li>Trained Random Forest forecasts on clean data vs. corrupted data scenarios</li>
+        <li>Measured performance degradation — RMSE rose from 3.95 to 4.02 (missing) and 4.65 (outliers)</li>
+        <li>Highlighted the importance of data quality checks before deploying sensor-based forecasts</li>
+      </ul>
+    </div>
+  </a>
+</div>
 
-  <div class="project-card">
-    <a href="https://github.com/Shumaila1987/Air-Quality-Forecasting-Model-Robustness-Test" target="_blank" rel="noopener noreferrer">
-      <div class="project-image-side"><img src="robustness_rmse_plot.png" alt="Air-Quality-Forecast Robustness-Test chart"></div>
-      <div class="project-text-side">
-        <h3>Air-Quality-Forecasting-Model Robustness-Test</h3>
-        <ul class="project-details">
-          <li>Tested Random-Forest forecast robustness for urban PM10 against synthetic positive-spike outliers.</li>
-          <li>Compared model performance on clean sensor data vs data with introduced measurement faults.</li>
-        </ul>
-      </div>
-    </a>
-  </div>
+
 
   <div class="project-card">
     <a href="https://github.com/Shumaila1987/Robustness-Analysis-Interactive-Dashboard" target="_blank" rel="noopener noreferrer">
