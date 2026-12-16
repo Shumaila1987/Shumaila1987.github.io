@@ -36,6 +36,7 @@ I hold dual Master’s degrees in Mathematics and Data Science. I am working as 
 | 16 | **Robustness‑Series‑Interactive‑Dashboard** | Consolidated four robustness‑testing experiment results into one interactive Power BI view; compare baseline‑RMSE & percentage‑error‑rise across all four forecast‑studies | Power BI · CSV data files |
 | 17 | **São Paulo Air‑Quality Monitoring – Interactive Power BI Map** | Geospatial PM2.5 air‑quality visualisation; manually created station‑coordinate reference table, slicer‑driven auto‑zoom Power BI dashboard |
 | 18 | **Air Quality Analysis — NO₂ Forecasting with Random Forest Regression** | Time-series analysis & forecasting of urban NO₂ concentrations · Identified seasonal patterns | Python · Pandas · Matplotlib · Scikit-learn |
+| 19 | **Netflix Content Analysis Dashboard** | Interactive Power BI dashboard exploring Netflix’s content library · Analysed movies vs TV shows, top producing countries, content ratings and release‑year trends | Power BI · Excel |
 
 ---
 
