@@ -37,6 +37,7 @@ I hold dual Master’s degrees in Mathematics and Data Science. I am working as 
 | 17 | **São Paulo Air‑Quality Monitoring – Interactive Power BI Map** | Geospatial PM2.5 air‑quality visualisation; manually created station‑coordinate reference table, slicer‑driven auto‑zoom Power BI dashboard |
 | 18 | **Air Quality Analysis — NO₂ Forecasting with Random Forest Regression** | Time-series analysis & forecasting of urban NO₂ concentrations · Identified seasonal patterns | Python · Pandas · Matplotlib · Scikit-learn |
 | 19 | **Netflix Content Analysis Dashboard** | Interactive Power BI dashboard exploring Netflix’s content library · Analysed movies vs TV shows, top producing countries, content ratings and release‑year trends | Power BI · Excel |
+| 20 | **E-Commerce Conversion Funnel Analysis Ideal vs Real User Behaviour** | Two-part funnel analysis: built an ideal conversion journey, then compared against 1M+ RetailRocket e-commerce events; biggest drop-off found at product view → add-to-cart stage | Power BI · Excel |
 
 ---
 
